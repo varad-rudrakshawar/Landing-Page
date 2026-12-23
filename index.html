@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acme — Simple by design</title>
+  <meta name="description" content="Acme is a minimal landing page template. Clean, fast, and distraction-free." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #0a0a0a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+      --radius: 12px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Nav */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+
+    .nav-links a:hover { color: var(--fg); }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 96px 0 80px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      max-width: 16ch;
+      margin: 0 auto 24px;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--muted);
+      max-width: 52ch;
+      margin: 0 auto 40px;
+    }
+
+    .cta {
+      display: inline-block;
+      background: var(--fg);
+      color: var(--bg);
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: opacity 0.15s, transform 0.15s;
+    }
+
+    .cta:hover { opacity: 0.85; transform: translateY(-1px); }
+
+    .cta-secondary {
+      display: inline-block;
+      margin-left: 12px;
+      padding: 14px 32px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--fg);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: border-color 0.15s;
+    }
+
+    .cta-secondary:hover { border-color: var(--fg); }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      padding: 48px 0 96px;
+    }
+
+    .feature {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: border-color 0.15s;
+    }
+
+    .feature:hover { border-color: var(--muted); }
+
+    .feature h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .feature p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .feature .icon {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 64px 0; }
+      .cta-secondary { margin: 12px 0 0; display: block; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <span class="logo">Acme</span>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <h1>Simple by design.</h1>
+      <p>Acme helps you launch clean, minimal products fast. No bloat, no distractions — just what matters.</p>
+      <a href="#features" class="cta">Get started</a>
+      <a href="#about" class="cta-secondary">Learn more</a>
+    </section>
+
+    <section class="features" id="features">
+      <div class="feature">
+        <span class="icon">⚡</span>
+        <h3>Fast by default</h3>
+        <p>A single HTML file with zero dependencies. Loads instantly, everywhere.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">🎨</span>
+        <h3>Minimal &amp; clean</h3>
+        <p>Thoughtful typography with Inter, generous whitespace, and a neutral palette.</p>
+      </div>
+      <div class="feature">
+        <span class="icon">📱</span>
+        <h3>Responsive</h3>
+        <p>Looks great on every screen size, from mobile to widescreen desktop.</p>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p>&copy; 2025 Acme. Built with minimalism in mind.</p>
+    </footer>
+  </div>
+</body>
+</html>
